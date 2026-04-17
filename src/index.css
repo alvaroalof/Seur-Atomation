@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Courier New", Courier, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom SEUR Palette */
+  --color-seur-blue: #002C5F;
+  --color-seur-red: #E30613;
+  --color-seur-bg: #F4F7F9;
+  --color-seur-border: #DADCE0;
+  --color-seur-text-muted: #5F6368;
+}
+
+@layer base {
+  body {
+    @apply bg-seur-bg text-[#1A1A1B] antialiased;
+  }
+}
